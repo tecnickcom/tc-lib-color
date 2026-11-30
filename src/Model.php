@@ -317,7 +317,7 @@ abstract class Model implements \Com\Tecnick\Color\Model\Template
             return $component / 12.92;
         }
 
-        return (float) \pow(($component + 0.055) / 1.055, 2.4);
+        return \pow(($component + 0.055) / 1.055, 2.4);
     }
 
     /**
@@ -326,7 +326,7 @@ abstract class Model implements \Com\Tecnick\Color\Model\Template
     private static function pivotXyzToLab(float $value): float
     {
         if ($value > 0.008_856_451_679_035_631) {
-            return (float) \pow($value, 1.0 / 3.0);
+            return \pow($value, 1.0 / 3.0);
         }
 
         return (7.787_037_037_037_037 * $value) + (16.0 / 116.0);

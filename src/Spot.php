@@ -210,6 +210,17 @@ class Spot extends \Com\Tecnick\Color\Web implements SpotRegistryInterface
     }
 
     /**
+     * Return true when a spot color with the given name is registered.
+     *
+     * @param string $name Full name of the spot color.
+     */
+    final public function hasSpotColor(string $name): bool
+    {
+        $key = $this->normalizeSpotColorName($name);
+        return $key !== '' && isset($this->spot_colors[$key]);
+    }
+
+    /**
      * Copy a spot color entry, including the mutable color models it holds.
      *
      * @param TSpotColor $spotColor Entry to copy.
@@ -636,6 +647,8 @@ class Spot extends \Com\Tecnick\Color\Web implements SpotRegistryInterface
                 $body = $this->getPdfLabSeparation($color['name'], $color['lab']);
             } elseif ($this->isCmykSpotColor($color['color'])) {
                 $body = $this->getPdfCmykSeparation($color['name'], $color['color']);
+
+                // @mago-expect analysis:unreachable-else-clause
             } else {
                 // neither a Lab nor a CMYK spot color: no object number is consumed
                 continue;

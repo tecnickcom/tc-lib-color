@@ -47,6 +47,28 @@ class SpotTest extends TestUtil
         $this->assertSame(0, \count($res));
     }
 
+    /** @throws \Com\Tecnick\Color\Exception */
+    public function testHasSpotColor(): void
+    {
+        $spot = $this->getTestObject();
+        $this->assertFalse($spot->hasSpotColor('My Brand'));
+        $this->assertFalse($spot->hasSpotColor('red'));
+        $this->assertFalse($spot->hasSpotColor(''));
+
+        $spot->addSpotColor('My Brand', new \Com\Tecnick\Color\Model\Cmyk([
+            'cyan' => 0.1,
+            'magenta' => 0.2,
+            'yellow' => 0.3,
+            'key' => 0.4,
+        ]));
+        $this->assertTrue($spot->hasSpotColor('My Brand'));
+        $this->assertTrue($spot->hasSpotColor('my-brand'));
+        $this->assertFalse($spot->hasSpotColor('red'));
+
+        $spot->getSpotColor('red');
+        $this->assertTrue($spot->hasSpotColor('red'));
+    }
+
     public function testNormalizeSpotColorName(): void
     {
         $spot = $this->getTestObject();
