@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * ColorStringProvider.php
  *
- * @since     2026-08-26
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ namespace Test;
  *
  * Consumed by WebTest and PdfTest.
  *
- * @since     2026-08-26
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>

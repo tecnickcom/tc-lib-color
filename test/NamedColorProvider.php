@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * NamedColorProvider.php
  *
- * @since     2026-08-26
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ namespace Test;
  *
  * Independent expectation for Web::WEBHEX.
  *
- * @since     2026-08-26
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>

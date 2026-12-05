@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * ColorModelTypeTest.php
  *
- * @since     2026-07-17
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ use Com\Tecnick\Color\ColorModelType;
 /**
  * ColorModelType enum test
  *
- * @since     2026-07-17
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>

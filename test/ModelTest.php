@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * ModelTest.php
  *
- * @since     2026-08-26
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>
@@ -25,7 +24,6 @@ use PHPUnit\Framework\Attributes\DataProvider;
 /**
  * Color Model base class test
  *
- * @since     2026-08-26
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>

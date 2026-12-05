@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * Model.php
  *
- * @since     2015-02-21
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>
@@ -25,7 +24,6 @@ use Com\Tecnick\Color\Exception as ColorException;
  *
  * Color Model class
  *
- * @since     2015-02-21
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>

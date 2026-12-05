@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * LocaleNeutralPatternTest.php
  *
- * @since       2026-11-20
  * @category    Library
  * @package     Color
  * @author      Nicola Asuni <info@tecnick.com>
@@ -31,7 +30,6 @@ use PHPUnit\Framework\TestCase;
  *   used only in u patterns;
  * - a ctype_* call other than ctype_digit and ctype_xdigit.
  *
- * @since       2026-11-20
  * @category    Library
  * @package     Color
  * @author      Nicola Asuni <info@tecnick.com>

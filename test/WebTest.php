@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * WebTest.php
  *
- * @since     2015-02-21
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ use PHPUnit\Framework\Attributes\DataProvider;
 /**
  * Web Color class test
  *
- * @since     2015-02-21
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>

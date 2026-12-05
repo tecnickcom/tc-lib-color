@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * TestUtil.php
  *
- * @since     2020-12-19
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ namespace Test;
 /**
  * Shared base class for the test suite: assertion helpers with float tolerances.
  *
- * @since     2020-12-19
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>

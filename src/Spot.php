@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * Spot.php
  *
- * @since     2015-02-21
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>
@@ -30,7 +29,6 @@ use Com\Tecnick\Color\Model\Lab;
  * Extension points: getSpotColor() and the protected resolveSpotColorData().
  * The registry mutators and the PDF emitters are final.
  *
- * @since     2015-02-21
  * @category  Library
  * @package   Color
  * @author    Nicola Asuni <info@tecnick.com>
