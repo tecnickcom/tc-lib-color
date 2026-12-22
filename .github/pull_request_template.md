@@ -12,7 +12,6 @@ Please include a summary of the change and include relevant motivation and conte
 - [ ] Any new code follows the style guidelines of this project.
 - [ ] The code changes have been self-reviewed.
 - [ ] Corresponding changes to the documentation have been made.
-- [ ] `CHANGELOG.md` has an entry under the appropriate heading.
 
 > Do not bump the VERSION file; the maintainer sets it at release time.
 

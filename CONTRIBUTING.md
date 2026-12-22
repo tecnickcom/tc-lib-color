@@ -44,7 +44,7 @@ Please follow the [Security Policy](SECURITY.md) and report them privately.
 
 ### Requirements
 
-- PHP **≥ 8.2**
+- PHP **≥ 8.3**
 - [Composer](https://getcomposer.org/) v2
 - `make`, `git`
 - `gawk` (used by `make versionup`)
@@ -181,7 +181,6 @@ Coverage reports are generated in `target/coverage/` by `make test-coverage`.
 - Target the `main` branch.
 - Keep PRs focused: one fix or feature per PR.
 - Ensure `make qa` passes locally before opening the PR.
-- Add an entry to `CHANGELOG.md` under the appropriate heading.
 - Do not bump the version number in your PR; that is handled by the maintainer at release time.
 - Be responsive to review feedback; stale PRs may be closed after an extended period of inactivity.
 
